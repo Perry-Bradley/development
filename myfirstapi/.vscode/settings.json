@@ -1,0 +1,5 @@
+{
+    // Global VS Code settings.json
+"files.autoSave": "afterDelay",
+"files.autoSaveDelay": 50
+}
